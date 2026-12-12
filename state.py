@@ -99,3 +99,17 @@ def historial_reciente(state: dict) -> list[dict]:
 
     return deepcopy(historial[-MAX_HISTORY:])
 
+# ============================================================
+# COMPATIBILIDAD CON EL PROGRAMA PRINCIPAL
+# ============================================================
+
+def inicializar_estado(
+    empleado: dict,
+    dia_onboarding: int = 1
+) -> dict:
+    """Inicializa el estado utilizando la función existente."""
+
+    return crear_estado(
+        empleado=empleado,
+        dia_onboarding=dia_onboarding
+    )
