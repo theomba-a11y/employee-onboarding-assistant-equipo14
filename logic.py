@@ -246,50 +246,10 @@ def procesar_turno(
 
 
 # ============================================================
-# 5. CHECKLIST PROVISIONAL
+# 5. CHECKLIST DINÁMICO VALIDADO
 # ============================================================
 
-def generar_checklist(
-    empleado: dict,
-    dia: int
-) -> dict:
-    """Devuelve un checklist provisional.
-
-    La generación dinámica y su validación se incorporarán
-    en el siguiente módulo de trabajo.
-    """
-
-    checklist = {
-        "empleado_id": empleado.get("id"),
-
-        "dia": dia,
-
-        "tareas": [
-            {
-                "id": "t01",
-
-                "titulo": (
-                    "Unirse a los canales obligatorios de Slack"
-                ),
-
-                "completada": False,
-
-                "fuente_doc": "doc_it_02",
-            }
-        ],
-
-        "mensaje_resumen": (
-            "Checklist provisional del primer día."
-        ),
-    }
-
-    return respuesta_ok(
-        "Checklist provisional",
-        {
-            "checklist": checklist,
-
-            "docs_usados": ["doc_it_02"],
-
-            "metricas": None,
-        }
-    )
+def generar_checklist(empleado: dict, dia: int) -> dict:
+    """Genera un checklist dinámico y validado."""
+    from checklist import generar_checklist_validado
+    return generar_checklist_validado(empleado, dia)
