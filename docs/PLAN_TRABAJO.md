@@ -21,7 +21,7 @@ Responsable: Teodulo
 
 ## Prioridad 3: Roles B y C
 
-Pendientes de confirmación por Natalia y Susana.
+Trabajo desarrollado individualmente ante la falta de coordinación del equipo.
 
 ## Prioridad 4: Integración
 

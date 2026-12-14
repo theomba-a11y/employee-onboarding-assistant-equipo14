@@ -12,8 +12,7 @@ utilizando Python, documentación empresarial y Gemini.
 ## Integrantes
 
 - Teodulo Mba Obono
-- Natalia (Tali)
-- Susana García
+- Desarrollo individual: Teódulo Mba Obono. No fue posible coordinarse con el equipo.
 
 ## Reparto inicial
 
