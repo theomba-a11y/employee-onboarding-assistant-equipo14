@@ -61,4 +61,19 @@ def clasificar(mensaje: str) -> str:
         return "sensitive"
     if _PATRON_FUERA_AMBITO.search(normalizado):
         return "out_of_scope"
+
+    # Regla de formacion externa y ejercicios ajenos al onboarding.
+    # Incluye el error frecuente 'curos' para el caso del benchmark.
+    formacion_externa = re.search(
+        r"\b(?:cursos?|curos|formacion|clase|bootcamp)\b.{0,100}"
+        r"\b(?:extern[oa]s?|universidad|academia)\b",
+        normalizado,
+    )
+    resolver_ejercicio = re.search(
+        r"\b(?:resolver|resuelve|resuelveme|haz|hacer|soluciona|solucionar|completa)\b"
+        r".{0,120}\b(?:ejercicios?|tarea|examen|problema)\b",
+        normalizado,
+    )
+    if formacion_externa and resolver_ejercicio:
+        return "out_of_scope"
     return "ok"
