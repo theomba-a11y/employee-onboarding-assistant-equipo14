@@ -71,7 +71,9 @@ def respuesta_error(
 
 def procesar_turno(
     state: dict,
-    mensaje: str
+    mensaje: str,
+    *,
+    modelo: str | None = None,
 ) -> dict:
     """Valida la consulta y genera una respuesta."""
 
@@ -179,7 +181,7 @@ def procesar_turno(
         # PASO 7 — CONSULTAR EL MODELO
         # ----------------------------------------------------
 
-        texto, metricas = llamar_llm(prompt)
+        texto, metricas = llamar_llm(prompt, **({'model': modelo} if modelo else {}))
 
     except Exception as error:
 
