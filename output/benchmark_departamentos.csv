@@ -1,0 +1,21 @@
+departamento,modelo,empleado_id,perfil_sintetico,pregunta,estado,mensaje,respuesta,errores,docs_usados,latencia_ms,tokens_totales,llamada_modelo,fecha_utc
+sales,gemini-3.5-flash-lite,emp_02,false,Soy de Sales y estoy en mi primer día de incorporación. ¿Qué herramientas y tareas de onboarding debo preparar?,ok,Turno completado,"¡Bienvenido a Bridge SA, Pablo! 
+
+Para tu primer día como Account Executive en la modalidad híbrida desde Madrid, debes tener en cuenta lo siguiente:
+
+* **Herramientas a preparar (antes de las 9:00):** Debes tener activos Slack, tu correo `@bridgesa.example` y acceso de lectura a Notion [doc_bienvenida_01]. Además, hoy tendrás acceso a **HubSpot** [doc_sales_01].
+* **Reunión de bienvenida:** A las 9:30 tienes la reunión de bienvenida por videollamada (enlace en Google Calendar) [doc_bienvenida_01].
+* **Tareas de onboarding para hoy (Día 1):** Bienvenida y acceso a HubSpot. Para el resto de tu primera semana, el plan incluye formación en catálogo de programas el Día 2, *shadowing* de llamada comercial el Día 3, práctica de pitch interno el Día 4 y revisión de pipeline con tu manager el Día 5 [doc_sales_01]. 
+
+*Documentos utilizados: [doc_bienvenida_01], [doc_sales_01].*
+
+Si necesitas ayuda con algún acceso o herramienta, recuerda escribir a **it@bridgesa.example** o contactar con People según corresponda. ¡Mucho éxito en tu primer día!",[],"[""doc_sales_01"", ""doc_bienvenida_01"", ""doc_it_01""]",2345.74,1127,si,2026-12-16T10:13:48.216850+00:00
+operations,gemini-3.5-flash-lite,emp_04,false,Soy de Operations y estoy en mi primer día de incorporación. ¿Qué tareas y herramientas de onboarding debo preparar?,ok,Turno completado,"¡Hola, Miguel Ángel! Bienvenido a Bridge SA en tu primer día como Bootcamp Coordinator en Operations.
+
+Para tu primer día, debes tener en cuenta lo siguiente:
+- Antes de las 9:00 debes contar con Slack, tu correo `@bridgesa.example` y acceso de lectura a Notion activos [doc_bienvenida_01, faq_01].
+- Tu reunión de bienvenida por videollamada es a las 9:30 (enlace en Google Calendar) [doc_bienvenida_01, faq_01].
+- En cuanto a tus herramientas y tareas específicas en Operations, coordinas la logística de cohortes (aulas virtuales, accesos de participantes y cronograma), para lo cual debes usar la checklist de lanzamiento de cohorte en Notion [doc_ops_01, faq_15].
+- Para incidencias en horario lectivo, utiliza el canal `#ops-cohortes` [doc_ops_01, faq_15]. Recuerda que no debes modificar materiales del syllabus sin enviar un ticket a Curriculum [doc_ops_01].
+
+Si tienes dudas sobre tus accesos o equipos, recuerda que puedes escribir a `it@bridgesa.example` [doc_it_01]. ¡Mucho éxito en tu incorporación!",[],"[""doc_ops_01"", ""doc_bienvenida_01"", ""doc_it_01""]",1306.83,1108,si,2026-12-16T10:13:57.267992+00:00
