@@ -21,7 +21,7 @@ Responsable: Teodulo
 
 ## Prioridad 3: Roles B y C
 
-Pendientes de confirmación por Natalia y Susana.
+Trabajo desarrollado individualmente ante la falta de coordinación del equipo.
 
 ## Prioridad 4: Integración
 
@@ -31,8 +31,8 @@ Pendientes de confirmación por Natalia y Susana.
 - Revisar Pull Requests.
 - Preparar entrega final.
 
-## Pendientes de coordinación
+## Cierre
 
-- Confirmar reparto B y C.
-- Confirmar usuarios de GitHub.
-- Revisar el enunciado oficial completo.
+- Roles B y C asumidos en desarrollo individual.
+- Demostraciones, casos trampa y benchmark ejecutados.
+- Revisión manual del benchmark registrada en `entregables/`.
