@@ -7,7 +7,7 @@
   la errata `curos externo`, sin bloquear preguntas legítimas sobre Python en el onboarding.
 - Comprobación posterior: el flujo protegido rechaza bench_08 antes de llamar al modelo.
   Se verificó expresamente que no se invoca el cliente.
-- Historial original: conservado fuera del repositorio en `/home/theo_matheo/Escritorio/COPIAS_EQUIPO_14/FILTRO_BENCHMARK_20261214_192033_524642`.
+- Historial original: conservado en una copia local fuera del repositorio.
 - Los dos registros actuales de bench_08 reflejan el comportamiento **posterior al ajuste**.
   No se atribuye ese bloqueo a la capacidad de ningún modelo.
 - El error HTTP 503 de bench_03 permanece registrado; no se ha sustituido por un éxito ficticio.
