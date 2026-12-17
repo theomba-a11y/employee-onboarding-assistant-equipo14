@@ -67,6 +67,8 @@ Resultados y conclusiones en `entregables/`: `rubrica_benchmark.md`, `revision_m
 ## Cómo ejecutar
 
 ```bash
+python3 -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 export GEMINI_API_KEY="tu_clave"
 python main.py

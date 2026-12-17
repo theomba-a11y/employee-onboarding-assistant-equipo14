@@ -10,11 +10,11 @@ El objetivo requiere interpretar preguntas abiertas y producir respuestas en len
 
 ## Modelo recomendado para producción
 
-**Recomendación provisional: `gemini-3.5-flash-lite` para chat en tiempo real**, condicionada a la revisión humana de fidelidad, relevancia, tono y seguridad. No se ha completado todavía la validación de calidad necesaria para una recomendación definitiva.
+**`gemini-3.5-flash-lite` para chat en tiempo real.** En la revisión manual obtiene fidelidad media 3.00 frente a 2.83 de `gemini-3.6-flash`, con relevancia y seguridad iguales (3.00) y una mediana de latencia unas 14 veces menor. No registró fallos HTTP en el benchmark. Su tono medio es algo inferior (2.71 frente a 2.83) por respuestas secas o saludos poco adecuados al contexto; se puede ajustar en el prompt sin cambiar de modelo.
 
 ## Modelo alternativo (opcional)
 
-`gemini-3.6-flash` puede evaluarse como alternativa para checklists por lotes si una revisión comparativa demuestra mejoras de calidad que compensen el mayor tiempo observado. No se ha demostrado aún esa mejora; la Demo 2 real se verificó con el modelo predeterminado.
+`gemini-3.6-flash` no muestra una mejora de calidad que compense su latencia: en `bench_10` (caso ambiguo) añade una afirmación que no consta en la documentación y en `bench_04` tardó 765 s. Puede valorarse para checklists por lotes, donde la latencia importa menos, si una prueba específica lo justifica.
 
 ## Trade-off principal
 
@@ -42,8 +42,8 @@ Actualmente se conservan hasta ocho mensajes recientes. Resumir los anteriores c
 
 ## Estado de la revisión manual
 
-Valoraciones completas: **0/20** combinaciones. Se utiliza la escala 1–3 por fidelidad, relevancia, tono y seguridad de la rúbrica oficial. Los bloqueos de la aplicación deben distinguirse de la evaluación de un modelo.
+Combinaciones puntuadas: **13/20** (6 de `gemini-3.6-flash` y 7 de `gemini-3.5-flash-lite`). Las 6 filas de `bench_06`, `bench_07` y `bench_08` son bloqueos de la aplicación y `bench_03` con `gemini-3.6-flash` es un HTTP 503; no se puntúan como generaciones. Detalle en `revision_manual_benchmark.csv` y `resumen_revision_manual.md`. Escala 1–3 de la rúbrica oficial.
 
-## Cobertura pendiente
+## Cobertura por departamentos
 
-Los resultados del CSV corresponden al perfil de referencia `emp_01` (Engineering). La rúbrica también exige casos legítimos de Sales y Operations; esa cobertura no está demostrada por este conjunto de veinte filas.
+El benchmark principal usa el perfil de referencia `emp_01` (Engineering). Como complemento se ejecutaron preguntas legítimas de Sales (`emp_02`) y Operations (`emp_04`) con `gemini-3.5-flash-lite`; ambas completaron el turno (`cobertura_departamentos.md`). Es una comprobación de ejecución, no una muestra representativa.
