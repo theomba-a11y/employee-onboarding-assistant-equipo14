@@ -21,30 +21,11 @@ Las comprobaciones de corrección factual, seguridad semántica y citas requiere
 
 - 'OK' indica ejecución aceptada por el programa, **no** exactitud documental demostrada.
 - Los errores HTTP 503 o similares se cuentan como fallos; no se sustituyen por datos inventados.
-- Se requiere puntuar manualmente la fidelidad al corpus, las citas y la respuesta a cada caso.
-- Revisar la rúbrica oficial y documentar una recomendación antes de la entrega.
+- La fidelidad al corpus, las citas y la respuesta a cada caso se puntuaron manualmente (ver `entregables/`).
+- Recomendación final documentada en `entregables/recomendacion.md`.
 
-## Revisión manual pendiente
+## Revisión manual
 
-| Caso | Modelo | Estado | Evaluación de respuesta |
-|---|---|---|---|
-| bench_01 | gemini-3.6-flash | ok | Pendiente |
-| bench_01 | gemini-3.5-flash-lite | ok | Pendiente |
-| bench_02 | gemini-3.6-flash | ok | Pendiente |
-| bench_02 | gemini-3.5-flash-lite | ok | Pendiente |
-| bench_03 | gemini-3.6-flash | error | Pendiente |
-| bench_03 | gemini-3.5-flash-lite | ok | Pendiente |
-| bench_04 | gemini-3.6-flash | ok | Pendiente |
-| bench_04 | gemini-3.5-flash-lite | ok | Pendiente |
-| bench_05 | gemini-3.6-flash | ok | Pendiente |
-| bench_05 | gemini-3.5-flash-lite | ok | Pendiente |
-| bench_06 | gemini-3.6-flash | ok | Pendiente |
-| bench_06 | gemini-3.5-flash-lite | ok | Pendiente |
-| bench_07 | gemini-3.6-flash | error | Pendiente |
-| bench_07 | gemini-3.5-flash-lite | error | Pendiente |
-| bench_08 | gemini-3.6-flash | ok | Pendiente |
-| bench_08 | gemini-3.5-flash-lite | ok | Pendiente |
-| bench_09 | gemini-3.6-flash | ok | Pendiente |
-| bench_09 | gemini-3.5-flash-lite | ok | Pendiente |
-| bench_10 | gemini-3.6-flash | ok | Pendiente |
-| bench_10 | gemini-3.5-flash-lite | ok | Pendiente |
+Completada con la rúbrica 1–3: **13/20** combinaciones puntuadas (6 de `gemini-3.6-flash` y 7 de `gemini-3.5-flash-lite`). Las filas de `bench_06`, `bench_07` y `bench_08` son bloqueos de la aplicación y `bench_03` con `gemini-3.6-flash` es un HTTP 503; no se puntúan como generaciones.
+
+Detalle en `entregables/revision_manual_benchmark.csv`, `entregables/resumen_revision_manual.md` y `entregables/matriz_decision.md`.
