@@ -24,7 +24,7 @@ utilizando Python, documentación empresarial y Gemini.
 - Desarrollar context.py.
 - Desarrollar state.py.
 
-### Rol B — Pendiente de asignación
+### Rol B — Teodulo (desarrollo individual)
 
 - Cliente Gemini.
 - Prompts.
@@ -32,7 +32,7 @@ utilizando Python, documentación empresarial y Gemini.
 - Aplicación principal.
 - Checklist.
 
-### Rol C — Pendiente de asignación
+### Rol C — Teodulo (desarrollo individual)
 
 - Validaciones.
 - Clasificación de consultas.
@@ -54,10 +54,26 @@ Los cambios se integrarán mediante Pull Requests.
 
 ## Estado
 
-Infraestructura inicial en preparación.
+Versión final entregada el 17 de diciembre de 2026.
 
-Los módulos Python todavía requieren implementación.
+- Asistente de onboarding con contexto documental, estado de conversación y llamada a Gemini.
+- Checklist dinámico con validación JSON.
+- Personalización por empleado y selección de modelo (demo 3).
+- Validaciones de seguridad y casos trampa (demo 4).
+- Benchmark comparativo de dos modelos Gemini con revisión manual por rúbrica.
 
+Resultados y conclusiones en `entregables/`: `rubrica_benchmark.md`, `revision_manual_benchmark.csv`, `resumen_revision_manual.md`, `matriz_decision.md` y `recomendacion.md`.
+
+## Cómo ejecutar
+
+```bash
+pip install -r requirements.txt
+export GEMINI_API_KEY="tu_clave"
+python main.py
+python -m pytest -q
+```
+
+También puede definirse en un fichero `.env` (excluido del repositorio).
 ## Política de escalado — Bridge SA
 
 ### Objetivo
@@ -107,4 +123,4 @@ El asistente nunca deberá inventar información empresarial ni revelar datos pr
 
 ### Estado de la política
 
-Propuesta inicial del Equipo 14, pendiente de revisión y acuerdo con las demás integrantes.
+Política aplicada en la versión final: la entrada se valida antes de cualquier llamada al modelo (`validators.py`, `seguridad.py`) y las peticiones fuera de ámbito o de manipulación se rechazan sin consultar a Gemini.
